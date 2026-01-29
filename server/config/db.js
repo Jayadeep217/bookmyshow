@@ -1,9 +1,6 @@
 const mongoose = require("mongoose");
 
-const MONGODB_IP = "localhost";
-const MONGODB_PORT = 27017;
-const MONGODB_DBNAME = "temp";
-const MONGODB_URI = `mongodb://${MONGODB_IP}:${MONGODB_PORT}/${MONGODB_DBNAME}`;
+const MONGODB_URI = process.env.MONGODB_CONNECTION_URI;
 
 async function dbConnect(params) {
   try {
